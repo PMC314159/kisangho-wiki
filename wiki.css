@@ -9,6 +9,12 @@
   --muted: #a6b6ca;
   --link: #a8ccff;
   --accent: #78aaff;
+  --page-edge: #527bc3;
+  --link-hover: #e0edff;
+  --profile-heading: #213b64;
+  --profile-heading-rule: #4d6b99;
+  --profile-label: #1d2b40;
+  --profile-label-text: #bfd3ef;
   font-family: "Pretendard", "Noto Sans KR", "Malgun Gothic", system-ui, sans-serif;
   background: var(--page);
   color: var(--text);
@@ -18,7 +24,25 @@
 
 body {
   margin: 0;
-  border-block-start: 4px solid #527bc3;
+  border-block-start: 4px solid var(--page-edge);
+}
+
+:root.yeji-theme {
+  --page: #211d1d;
+  --panel: #2d2625;
+  --profile-surface: #262120;
+  --rule: #52433f;
+  --text: #fbf3ef;
+  --body-text: #e8dbd5;
+  --muted: #c6b3a9;
+  --link: #f2cbb5;
+  --accent: #dbab91;
+  --page-edge: #ac806e;
+  --link-hover: #fff1e7;
+  --profile-heading: #533b34;
+  --profile-heading-rule: #786054;
+  --profile-label: #352a27;
+  --profile-label-text: #ead0c0;
 }
 
 a {
@@ -26,7 +50,7 @@ a {
   text-underline-offset: 0.2em;
 }
 
-a:hover { color: #e0edff; }
+a:hover { color: var(--link-hover); }
 
 :focus-visible {
   outline: 2px solid var(--accent);
@@ -106,8 +130,8 @@ h1 {
   flex-wrap: wrap;
   gap: 6px 12px;
   padding: 13px 16px 16px;
-  border-block-end: 1px solid #4d6b99;
-  background: #213b64;
+  border-block-end: 1px solid var(--profile-heading-rule);
+  background: var(--profile-heading);
 }
 
 .profile-heading h2 {
@@ -142,8 +166,8 @@ h1 {
 
 .profile-table th {
   width: 24%;
-  background: #1d2b40;
-  color: #bfd3ef;
+  background: var(--profile-label);
+  color: var(--profile-label-text);
   border-inline-end: 1px solid var(--rule);
 }
 
