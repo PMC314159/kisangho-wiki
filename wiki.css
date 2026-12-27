@@ -27,24 +27,6 @@ body {
   border-block-start: 4px solid var(--page-edge);
 }
 
-:root.yeji-theme {
-  --page: #211d1d;
-  --panel: #2d2625;
-  --profile-surface: #262120;
-  --rule: #52433f;
-  --text: #fbf3ef;
-  --body-text: #e8dbd5;
-  --muted: #c6b3a9;
-  --link: #f2cbb5;
-  --accent: #dbab91;
-  --page-edge: #ac806e;
-  --link-hover: #fff1e7;
-  --profile-heading: #533b34;
-  --profile-heading-rule: #786054;
-  --profile-label: #352a27;
-  --profile-label-text: #ead0c0;
-}
-
 a {
   color: var(--link);
   text-underline-offset: 0.2em;
